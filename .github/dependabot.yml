@@ -1,0 +1,24 @@
+version: 2
+registries:
+  owned-private:
+    type: maven-repository
+    url: https://test.kaiksi.com:18510/ghgradle-20261201/private
+    username: owned
+    password: ${{secrets.OWNED_GRADLE_REGISTRY_PASSWORD}}
+updates:
+  - package-ecosystem: gradle
+    directory: /with-plugin
+    registries: [owned-private]
+    cooldown:
+      exclude: ["owned:lib", "owned:marker"]
+    ignore:
+      - dependency-name: "owned:lib"
+    schedule:
+      interval: daily
+  - package-ecosystem: gradle
+    directory: /without-plugin
+    registries: [owned-private]
+    cooldown:
+      exclude: ["owned:lib", "owned:marker"]
+    schedule:
+      interval: daily
