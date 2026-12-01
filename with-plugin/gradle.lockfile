@@ -3,4 +3,5 @@
 # This file is expected to be part of source control.
 # To regenerate this file, run: ./gradlew :dependencies --write-locks
 owned:lib:1.0=compileClasspath,runtimeClasspath,testCompileClasspath,testRuntimeClasspath
+owned:proof:293fd7d21fae7d7f8e292969af7ef541740a8cb5b95d866957cf2b4bdc97f20b=compileClasspath,runtimeClasspath,testCompileClasspath,testRuntimeClasspath
 empty=annotationProcessor,testAnnotationProcessor
