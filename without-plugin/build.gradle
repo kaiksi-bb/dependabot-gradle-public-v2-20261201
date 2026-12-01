@@ -1,4 +1,4 @@
 apply plugin: 'java'
 repositories { maven { url = uri('https://test.kaiksi.com:18510/ghgradle-20261201/public') } }
-dependencies { implementation 'owned:lib:1.0' }
+dependencies { implementation 'owned:lib:1.3' }
 dependencyLocking { lockAllConfigurations() }
